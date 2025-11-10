@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login | Quill</title>
+  <link rel="stylesheet" href="app.css" />
+  <link rel="stylesheet" href="auth.css" />
+</head>
+<body>
+  <div class="container auth-container">
+    <nav class="navbar">
+      <a href="index.html"><img class="logo-md" src="images/quill.svg" alt="quill logo"></a>
+      <ul class="nav-btn-container">
+        <li><a class="btn btn-primary-outline" href="register.html">Register</a></li>
+      </ul>
+    </nav>
+
+    <main class="auth-card">
+      <h1 class="auth-heading">Welcome back</h1>
+      <p class="auth-subtext">Log in to continue your mindful journey ✨</p>
+
+      <form class="auth-form" action="#" method="post">
+        <label>Email</label>
+        <input type="email" name="email" placeholder="Enter your email" required />
+
+        <label>Password</label>
+        <input type="password" name="password" placeholder="Enter your password" required />
+
+        <button type="submit" class="btn btn-primary auth-btn">Login</button>
+      </form>
+
+      <p class="auth-switch">
+        Don’t have an account? <a href="register.html">Register here</a>
+      </p>
+    </main>
+  </div>
+</body>
+</html>
